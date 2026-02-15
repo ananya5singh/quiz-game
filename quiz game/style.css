@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width: 100vw;
+    height:100vh;
+    background-color: hsl(var(--hue),0%,40%);
+}
+/* root can be used to make changes easily on the webpage ,
+it have highest,create css variable with -- inside root,
+and variable name is decided by the user,
+mainly used for themes 
+and are accessed using var() */
+
+/* color theory
+rgb(250,0,0) SO IT WILL BE RED COLOR
+but in 
+HSL=hue +saturation+lightness 
+hue(0 to 300 range)
+where 0=red,60=yellow,120=cyan,200=sky blue 240=blue,300=purple.
+
+saturation(0 to100%)
+0 =no color or grey
+50=normal color
+100%=strong
+lightness(0 to 100%)
+0%=black,100%=white color.
+*/
+:root{
+--hue-color:200;
+--hue-wrongans:5;
+--hue-correctans:160;
+}
+body.wrong{
+    --hue:var(--hue-wrongans);
+    background-color:brown;
+/* variable --hue created ,so that we can easily switch with the help of js */
+}
+
+body.correct{
+    --hue:var(--hue-correctans);
+background-color:lightgreen ;
+}
+.quiz-container{
+background-color: white;
+width: 80%;/*small devices ke liye  80% of the device width le lega*/
+max-width:1000px; /* laptop ke liye maximum width 1000px tak*/
+border:5px solid grey;
+border-radius: 10px;
+padding:15px;
+}
+.btn-grid{
+    display: grid;/*matlab grid item row aur column dono me hai.aur agr flex hota to ya to ek row hoti ya 1 columns chahe kaise bhi positioning kar le align aur justify se*/
+    grid-template-columns: repeat(2, auto);
+    gap:15px;
+
+}
+.btn{
+padding:10px;
+--hue:var(--hue-color);
+background-color:hsl(var(--hue),50%,50%);
+border-radius: 10px;
+text-align: center;
+color:rgb(238, 248, 248);
+font-weight: bolder;
+}
+.btn:hover{
+    border-color:black;
+    cursor:pointer;
+}
+.btn.correct{
+    --hue:var(--hue-correctans);
+}
+.btn.wrong{
+    --hue:var(--hue-wrongans);
+    
+}
+.start-btn, .next-btn{
+    font-size: 1.3rem;font-weight:600;
+    padding:10px 20px;
+    border-radius: 5px;
+
+}
+.controls{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-top: 20px;
+    gap:20px;
+}
+.hide
+{display: none;}
+/*its magic*/

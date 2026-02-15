@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body >
+    <div class="quiz-container">
+        <div class="question-container hide">
+            <div id="question">Question</div>
+            <div id="answer-button" class="btn-grid">
+                <button class="btn ">Answer 1</button>
+                <button class="btn">Answer 2</button>
+                <button class="btn">Answer 3</button>
+                <button class="btn">Answer 4</button>
+            </div>
+        </div>
+        <div class="controls">
+            <button id="start-btn" class="start-btn btn">Start</button>
+            <button id="next-btn" class="next-btn hide">Next</button>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
+<!-- we can use multiple classes on same elemnt but not multiple class attribute on the same element. -->
+ <!-- <button class=="btn btn-grid text "</button> this is correct-->
+  <!-- but <button class= "btn"  class="btn-grid"</button> this is incorrect as a elemnet can not have multiple class attribute,so the class
+    btn-grid will be ignored by the browser-->
